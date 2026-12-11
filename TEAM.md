@@ -30,3 +30,9 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Công việc đã làm và phần bài phụ trách: Tạo fork repo chung của nhóm, thống nhất bối cảnh dự án Sương Mai (gắn tiếp từ Lab 19), trực tiếp hoàn thiện **Bài 1 (`01-stakeholder.md`)** với 7 stakeholder & ma trận 4 nhóm, và **Bài 2 (`02-pitch-raci.md`)** với pitch nửa trang cho Nhà tài trợ sản phẩm, câu trả lời phản biện về rủi ro quyền riêng tư OCR ảnh và bảng RACI 6 dòng.
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `README.md`, `TEAM.md`, `report/team/01-stakeholder.md`, `report/team/02-pitch-raci.md` trên nhánh `master` repo nhóm.
 - Điều đã học hoặc cách áp dụng vào dự án: Tách bạch rõ `A` nội bộ team (như tạm dừng hệ thống khi lỗi trích hạn vượt ngưỡng) với `A` thuộc stakeholder (quyết định cho phép dùng chính thức) giúp đội không bị đùn đẩy trách nhiệm khi đưa Sương Mai vào thử nghiệm thực tế.
+
+### DoThanhMai-2A202603862
+
+- Công việc đã làm và phần bài phụ trách: Phụ trách **Bài 3 (`report/team/03-ai-team.md`)** — chọn kiến trúc team kết hợp, xác định Stream-aligned team theo Team Topologies, vẽ sơ đồ vai trò hiện có/6 tháng và đề xuất thứ tự bổ sung 3 vị trí cho dự án Sương Mai.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/03-ai-team.md` và cập nhật `TEAM.md` qua Pull Request vào repo chung.
+- Điều đã học hoặc cách áp dụng vào dự án: Khi đội mới chỉ có 3 người ở giai đoạn pilot, việc xếp đúng thứ tự bổ sung cộng tác viên gán nhãn trước kỹ sư tích hợp và tham vấn tuân thủ theo đợt giúp tiết kiệm chi phí mà vẫn chặn được rủi ro kỹ thuật và pháp lý.
