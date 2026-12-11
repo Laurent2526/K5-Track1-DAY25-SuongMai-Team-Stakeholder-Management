@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Sương Mai (SuongMai) |
+| Dự án và việc AI hỗ trợ | Sương Mai — Trợ lý gom ghi chú/ảnh chụp màn hình trong ngày vào Inbox 20:00, trích xuất đầu việc & hạn chót để người dùng duyệt trước khi đặt nhắc (`Option B: Co-Creation`). |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng trực tiếp: sinh viên và người đi làm trẻ hay ghi chú nhanh. Người có quyền quyết định: Trưởng ban sản phẩm / Cố vấn phê duyệt gói thử nghiệm và Quản lý tuân thủ (duyệt xử lý ảnh chụp). |
+| Giai đoạn hiện tại | Chuyển từ nguyên mẫu Option B (Lab 19) sang thử nghiệm nhỏ có kiểm soát trên 15–20 người dùng trong 30 ngày. |
+| Vấn đề cần xử lý tiếp | Chốt ngân sách/phạm vi thử nghiệm 30 ngày, xử lý bài toán quyền riêng tư khi OCR ảnh chụp màn hình và phân rõ RACI tạm dừng hệ thống khi AI trích sai hạn. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
